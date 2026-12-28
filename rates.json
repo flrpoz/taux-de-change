@@ -17,13 +17,13 @@
       "termsUrl": "https://wise.com/ca/legal/terms-of-use"
     }
   },
-  "checkedAt": "2026-12-27T19:03:49.011Z",
+  "checkedAt": "2026-12-28T23:55:49.850Z",
   "currencies": {
     "EUR": {
       "reference": {
-        "rate": 1.5362,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 1.5321,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=EUR&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -38,9 +38,9 @@
     },
     "USD": {
       "reference": {
-        "rate": 1.4364,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 1.435,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -55,9 +55,9 @@
     },
     "AUD": {
       "reference": {
-        "rate": 0.93602,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 0.93284,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=AUD&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -72,9 +72,9 @@
     },
     "IDR": {
       "reference": {
-        "rate": 0.00007794,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 0.000077783,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=IDR&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -89,9 +89,9 @@
     },
     "JPY": {
       "reference": {
-        "rate": 0.008869,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 0.0088265,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=JPY&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -106,9 +106,9 @@
     },
     "GBP": {
       "reference": {
-        "rate": 1.835,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 1.834,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -123,9 +123,9 @@
     },
     "CHF": {
       "reference": {
-        "rate": 1.6609,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 1.6587,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=CHF&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -140,9 +140,9 @@
     },
     "NZD": {
       "reference": {
-        "rate": 0.77371,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 0.77172,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=NZD&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -157,9 +157,9 @@
     },
     "THB": {
       "reference": {
-        "rate": 0.042358,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 0.042154,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=THB&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -174,9 +174,9 @@
     },
     "MXN": {
       "reference": {
-        "rate": 0.072048,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 0.071899,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=MXN&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -191,9 +191,9 @@
     },
     "SGD": {
       "reference": {
-        "rate": 1.1057,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 1.1029,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=SGD&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
@@ -208,9 +208,9 @@
     },
     "HKD": {
       "reference": {
-        "rate": 0.18326,
-        "stamp": "2026-12-24 · heure de fixation non fournie",
-        "rateDate": "2026-12-24",
+        "rate": 0.18305,
+        "stamp": "2026-12-28 · heure de fixation non fournie",
+        "rateDate": "2026-12-28",
         "source": "https://api.frankfurter.dev/v1/latest?base=HKD&symbols=CAD",
         "status": "estimated",
         "feeMode": "exclusive"
